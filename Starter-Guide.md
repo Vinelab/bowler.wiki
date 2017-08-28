@@ -71,3 +71,13 @@ public function handle(Producer $producer)
    $producer->send(json_encode($this->data));
 }
 ```
+
+In this example we setup a `fanout` type queue.
+
+We encourage you to educate yourself about messaging queues basics by going through the documentation and [tutorials](https://www.rabbitmq.com/getstarted.html) provided by RabbitMQ.
+
+Important concepts:
+- Queue types
+- Exchange
+- Delivery Mode
+- Durable
