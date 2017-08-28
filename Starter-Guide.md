@@ -50,7 +50,7 @@ From your CLI:
 
 #### Producer
 
-##### Manually
+##### Traditional
 ```php
 
 public function handle()
