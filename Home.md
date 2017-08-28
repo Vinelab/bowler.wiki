@@ -3,7 +3,7 @@
 Welcome to the Bowler wiki!
 
 ## Table of Content
-* Introduction
+* [Introduction](https://github.com/Vinelab/bowler/wiki/Introduction)
 * Starter Guide
 * Producers in depth
 * Consumers in depth
